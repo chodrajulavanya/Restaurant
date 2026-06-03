@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Golden Fork | Fine Dining Restaurant</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            color: #333;
+            line-height: 1.6;
+            background-color: #fdfbf7;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Navigation */
+        header {
+            background-color: #1a1a1a;
+            color: #fff;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #d4af37; /* Gold */
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a:hover {
+            color: #d4af37;
+            transition: 0.3s;
+        }
+
+        /* Hero Section */
+        .hero {
+			background:
+				linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+				url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80');
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+
+			height: 100vh;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+			color: #fff;
+			text-align: center;
+			padding: 0 20px;
+			margin-top: 60px;
+		}
+		
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            color: #d4af37;
+        }
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+        .btn {
+            background-color: #d4af37;
+            color: #1a1a1a;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: #fff;
+            color: #d4af37;
+        }
+
+        /* Section Layouts */
+        section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: #d4af37;
+            margin: 10px auto 0;
+        }
+
+        /* Menu Section */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .menu-item {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-left: 4px solid #d4af37;
+        }
+        .menu-item-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .price {
+            color: #d4af37;
+        }
+
+        /* Reservation Section */
+        .reservation {
+            background-color: #1a1a1a;
+            color: #fff;
+            max-width: 100%;
+        }
+        .reservation .section-title {
+            color: #fff;
+        }
+        .booking-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #2a2a2a;
+            padding: 40px;
+            border-radius: 8px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: #ccc;
+        }
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #444;
+            background-color: #1a1a1a;
+            color: #fff;
+            border-radius: 4px;
+        }
+
+        /* Footer Section */
+        footer {
+            background-color: #111;
+            color: #aaa;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 14px;
+        }
+        footer p {
+            margin-bottom: 10px;
+        }
+        .footer-highlight {
+            color: #d4af37;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">The Golden Fork</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#reservation">Book Table</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Experience Fine Dining</h1>
+        <p>Crafting delicious memories since 2015</p>
+        <a href="#reservation" class="btn">Reserve a Table</a>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <h2 class="section-title">Our Signature Dishes</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="menu-item-header">
+                    <span>Truffle Ribeye Steak</span>
+                    <span class="price">$42.00</span>
+                </div>
+                <p>Prime ribeye grilled over white oak, basted in black truffle butter.</p>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-header">
+                    <span>Pan-Seared Sea Bass</span>
+                    <span class="price">$36.00</span>
+                </div>
+                <p>Served over a bed of saffron risotto with lemon herb drizzle.</p>
+            </div>
+            <div class="menu-item">
+                <div class="menu-item-header">
+                    <span>Wild Mushroom Gnocchi</span>
+                    <span class="price">$24.00</span>
+                </div>
+                <p>Hand-rolled potato gnocchi with creamy gorgonzola sauce.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" style="background-color: #f7f4ed;">
+        <h2 class="section-title">Our Story</h2>
+        <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+            <p style="font-size: 18px; margin-bottom: 20px;">
+                At The Golden Fork, we combine traditional culinary techniques with modern innovation. Every ingredient is sourced locally from sustainable farms to ensure unparalleled freshness and flavor.
+            </p>
+            <p><strong>Opening Hours:</strong> Tue - Sun: 5:00 PM - 11:00 PM (Closed Mondays)</p>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation">
+        <h2 class="section-title">Make A Reservation</h2>
+        <form class="booking-form" onsubmit="alert('Reservation request submitted!'); return false;">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required placeholder="John Doe">
+            </div>
+            <div class="form-group">
+                <label for="date">Date</label>
+                <input type="date" id="date" required>
+            </div>
+            <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <select id="guests">
+                    <option value="2">2 People</option>
+                    <option value="4">4 People</option>
+                    <option value="6">6+ People</option>
+                </select>
+            </div>
+            <button type="submit" class="btn" style="width: 100%;">Find a Table</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 The Golden Fork. All rights reserved.</p>
+        <p>123 Luxury Avenue, Foodie City | Phone: <span class="footer-highlight">(555) 123-4567</span></p>
+    </footer>
+
+</body>
+</html>
+
