@@ -1,0 +1,23 @@
+version: '3.9'
+
+services:
+  aws:
+    image: chodrajulavanya/aws
+    ports:
+      - "80:80"
+    deploy:
+      replicas: 3
+
+  devops:
+    image: chodrajulavanya/devops
+    ports:
+      - "81:80"
+    deploy:
+      replicas: 3
+
+  linux:
+    image: chodrajulavanya/linux
+    ports:
+      - "82:80"
+    deploy:
+      replicas: 3
